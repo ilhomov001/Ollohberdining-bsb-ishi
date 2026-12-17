@@ -1,0 +1,21 @@
+# Operatsion tizim fayllari
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Muharrir sozlamalari
+.vscode/
+.idea/
+
+# Bog'liqliklar va loglar
+node_modules/
+npm-debug.log*
+*.log
+
+# Maxfiy sozlamalar
+.env
+
+# Vaqtinchalik fayllar
+*.tmp
+*.bak
+*.swp
